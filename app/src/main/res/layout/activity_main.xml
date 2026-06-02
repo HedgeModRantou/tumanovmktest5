@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etFilename"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите название файла"
+            android:inputType="text"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите содержимое файла"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Сохранить"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnRead"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Прочитать"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Удалить"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAppend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить информацию в файл"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnExternal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Внешнее хранилище"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="200dp"
+            android:hint="Содержимое файла"
+            android:textSize="14sp"
+            android:gravity="top"
+            android:padding="8dp"
+            android:background="#F5F5F5"/>
+
+    </LinearLayout>
+
+</ScrollView>
